@@ -59,6 +59,8 @@ I am interested in the diversity and evolutionary history of Neotropical groups 
 
 ### **Online Resources**
 
+<[img width="3885" height="3232" alt="anthribidaesticker3" src="https://github.com/user-attachments/assets/f4ea2b1a-ccd9-4e46-ba9a-4ff9b90dc99b"](https://anthribidae.github.io) />
+
 - [**Anthribidae Website.**](https://anthribidae.github.io) Website dedicated to share information about the Anthribidae groups (2022-present).
   
 - [**Anthribidae Catalog.**](https://anthribidae.github.io/species) Virtual Catalog of Anthribidae generated with TaxonWorks and TaxonPages (2023-present).
