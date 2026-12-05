@@ -59,7 +59,7 @@ I am interested in the diversity and evolutionary history of Neotropical groups 
 
 ### **Online Resources**
 
-[<img alt="LoansAnthribidae" src="https://github.com/samantaorellana/samantaorellana.github.io/blob/main/assets/theme/images/anthribidaesticker3.png?raw=true" />](<[img width="6654" height="1474" alt="LoansAnthribidae" src="https://github.com/samantaorellana/samantaorellana.github.io/blob/main/assets/theme/images/anthribidaesticker3.png?raw=true"](https://anthribidae.github.io) />)
+[<img alt="LoansAnthribidae" src="https://github.com/samantaorellana/samantaorellana.github.io/blob/main/assets/theme/images/anthribidaesticker3.png?raw=true" />](https://anthribidae.github.io) />)
 
 - [**Anthribidae Website.**](https://anthribidae.github.io) Website dedicated to share information about the Anthribidae groups (2022-present).
   
