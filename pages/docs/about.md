@@ -16,6 +16,7 @@ permalink: /docs/about
 
 <img width="2048" height="1122" alt="FieldWorkPanama_" src="https://github.com/user-attachments/assets/36db4546-1935-4655-abe8-456485b276b1" />
 
+`<object data="https://github.com/samantaorellana/samantaorellana.github.io/blob/main/assets/theme/images/CV_SOrellana2026Dec.pdf" width="1000" height="1000" type='application/pdf'/>`
 
 ### **Education**
 - **Ph.D. in Evolutionary Biology**, School of Life Sciences, Arizona State University, Tempe, AZ, United States of America (2024).
