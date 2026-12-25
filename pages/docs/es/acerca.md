@@ -54,8 +54,6 @@ permalink: /docs/es/acerca
   
 -  [**Portal de Biodiversidad de Guatemala**](https://biodiversidad.gt). Co-administradora del Portal. (2020-presente)
   
--  [**Weevil Portal**](https://weevil.symbiota.org). Administradora del Portal. (2025-presente)
-
 -  [**Especímenes Colectados e Identificados**](https://bionomia.net/0000-0002-4098-5823). Contribuciones a colecciones científicas.
 
 ---
