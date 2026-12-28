@@ -33,6 +33,14 @@ permalink: /docs/es/acerca
 
 ---
 
+### **Capacitaciones Complementarias**
+ 
+- [**Global Nodes Training**](https://globalnodes.gbif.org/en/2025gnt/). Global Biodiversity Information Facility, Bogotá, Colombia (2025).
+- [**Entomological Collection Management Workshop.**](https://ecnweb.net/workshop/alumni/) Entomological Collection Network and Arizona State University, Arizona, EEUU (2022).
+- **Digitization Academy: Introduction to Biodiversity Specimen Digitization.** iDigBio, University of Florida, Florida State University and Florida Museum, virtual (2021).
+
+---
+
 ### **Experiencia Profesional**
 
 - [**Investigadora Posdoctoral**](https://biodiversity.ku.edu/people/samanta-orellana), Biodiversity Institute and Natural History Museum, University of Kansas, Lawrence, KS, EEUU (2025-presente)
