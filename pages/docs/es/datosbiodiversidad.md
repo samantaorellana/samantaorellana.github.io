@@ -34,7 +34,7 @@ He trabajado y colaborado como voluntaria en colecciones de historia natural por
 
 ### **Servicio**
 
--  [**Symbiota Support Hub**](https://symbiota.org/about-us/). Coordinadora para Comunidades Latinoamericanas. (2021-presente)
+-  [**Symbiota Support Hub**](https://symbiota.org/about-us/). Apoyo para Comunidades Latinoamericanas. (2021-presente)
   
 -  [**Instalación Global de Información de Biodiversidad**](https://www.gbif.org/publisher/96710dc8-fecb-440d-ae3e-c34ae8a9616f). Delegada del Nodo Symbiota y [mentora](https://www.gbif.org/mentors). (2022-presente)
   
