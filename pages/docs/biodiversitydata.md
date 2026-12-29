@@ -34,7 +34,7 @@ I have volunteered and worked in natural history collections for over 15 years i
 
 ### **Service**
 
--  [**Symbiota Support Hub**](https://symbiota.org/about-us/). Coordinator for Communities in Latin America. (2021-present)
+-  [**Symbiota Support Hub**](https://symbiota.org/about-us/). Support for Communities in Latin America. (2021-present)
   
 -  [**Global Biodiversity Information Facility**](https://www.gbif.org/publisher/96710dc8-fecb-440d-ae3e-c34ae8a9616f). Symbiota Node delegate and [mentor](https://www.gbif.org/mentors). (2022-present)
   
