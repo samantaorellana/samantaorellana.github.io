@@ -10,7 +10,7 @@ permalink: /docs/inicio
 ---
 <img width="4116" height="1870" alt="SO" src="https://github.com/user-attachments/assets/121c9a62-28d0-47dd-9ea8-f48b2f9f818e" />
 
-**¡Bienvenidos!** Soy una bióloga y entomóloga guatemalteca con amplia experiencia en [colecciones de historia natural](https://es.bionomia.net/0000-0002-4098-5823) y plataformas de digitalización. Mis investigaciones incluyen diversidad y sistemática de Anthribidae (Coleoptera: Curculionoidea) neotropicales, además de movilización de datos e imágenes de especímenes. Como parte del equipo [Symbiota](https://symbiota.org/about-us/) y la [red de GBIF](https://www.gbif.org/mentors), colaboro activamente con colecciones latinoamericanas para avanzar sus iniciativas de datos de biodiversidad. No duden en [contactarme](https://orcid.org/0000-0002-4098-5823) para discutir colaboraciones.
+**¡Bienvenidos!** Soy una bióloga y entomóloga guatemalteca con amplia experiencia en [colecciones de historia natural](https://es.bionomia.net/0000-0002-4098-5823) y plataformas de digitalización. Mis investigaciones incluyen diversidad y sistemática de [Anthribidae neotropicales](https://samantaorellana.github.io/docs/es/anthribidae), así como la [movilización de datos e imágenes](https://samantaorellana.github.io/docs/biodiversitydata) de especímenes. Como parte del equipo [Symbiota](https://symbiota.org/about-us/) y la [red de GBIF](https://www.gbif.org/mentors), colaboro activamente con colecciones latinoamericanas para avanzar sus iniciativas de datos de biodiversidad. No duden en [contactarme](https://orcid.org/0000-0002-4098-5823) para discutir colaboraciones.
 
 ---
 
