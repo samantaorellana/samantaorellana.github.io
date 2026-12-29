@@ -9,7 +9,7 @@ permalink: /
 <img width="4116" height="1870" alt="SO" src="https://github.com/user-attachments/assets/aaf9b308-fcb6-457a-8555-797ad5d72a6a" />
 
 
-**Welcome!** I am a Guatemalan biologist and entomologist with extensive experience in [natural history collections](https://bionomia.net/0000-0002-4098-5823) and digitizaton platforms. My research includes diversity and systematics of Neotropical [fungus weevils](https://samantaorellana.github.io/docs/anthribidae), as well as mobilization of specimen data and images. As part of the [Symbiota team](https://symbiota.org/about-us/) and the [GBIF Network](https://www.gbif.org/mentors), I actively collaborate with Latin American collections to advance their [biodiversity data initiatives](https://samantaorellana.github.io/docs/biodiversitydata). Don't hesitate to [contact](https://orcid.org/0000-0002-4098-5823) me to discuss collaborations. 
+**Welcome!** I am a Guatemalan biologist and entomologist with extensive experience in [natural history collections](https://bionomia.net/0000-0002-4098-5823) and digitizaton platforms. My research includes diversity and systematics of Neotropical [fungus weevils](https://samantaorellana.github.io/docs/anthribidae), as well as [mobilization of specimen data](https://samantaorellana.github.io/docs/biodiversitydata) and images. As part of the [Symbiota team](https://symbiota.org/about-us/) and the [GBIF Network](https://www.gbif.org/mentors), I actively collaborate with Latin American collections to advance their [biodiversity data initiatives](https://samantaorellana.github.io/docs/biodiversitydata). Don't hesitate to [contact](https://orcid.org/0000-0002-4098-5823) me to discuss collaborations. 
 
 ---
 
